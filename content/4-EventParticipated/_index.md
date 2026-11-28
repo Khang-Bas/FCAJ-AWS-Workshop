@@ -24,6 +24,8 @@ This section records events I attended during my internship, the topics discusse
 ### [Event 2](4.2-Event2/)
 &emsp;**Event Name:** AWS Cloud Day and AI
 
+&emsp;**Time:** 8:00 AM - 5:00 PM, Tuesday, September 29, 2026
+
 &emsp;**Location:** Floor 26, Bitexco Financial Tower, Ho Chi Minh City
 
 &emsp;**Role:** Attendee
@@ -33,7 +35,7 @@ This section records events I attended during my internship, the topics discusse
 ### [Event 3](4.3-Event3/)
 &emsp;**Event Name:** MEET UP
 
-&emsp;**Time:** 09:00–12:00 (UTC+7), October 24, 2026
+&emsp;**Date & Time:** 09:00–12:00 (UTC+7), October 24, 2026
 
 &emsp;**Location:** Floor 26, Bitexco Financial Tower, Ho Chi Minh City
 
@@ -44,6 +46,9 @@ This section records events I attended during my internship, the topics discusse
 ### [Event 4](4.4-Event4/)
 &emsp;**Event Name:** Smart Plushies for Children
 
-&emsp;**Activities:** Programming, sound training, and making smart plush toys as gifts for children.
+&emsp;**Date & Time:** 1:30 PM - 3:30 PM, Monday, October 26, 2026
 
-&emsp;**Role:** Participant
+&emsp;**Location:** Floor 36, Bitexco Financial Tower, Ho Chi Minh City
+
+
+&emsp;**Role:** Attendee

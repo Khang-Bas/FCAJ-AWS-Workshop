@@ -14,7 +14,26 @@ I attended **AWS Cloud Day and AI** to examine how cloud architecture, data mode
 | Field | Details |
 | :--- | :--- |
 | Location | Floor 26, Bitexco Financial Tower, Ho Chi Minh City. |
+| Date | Tuesday, September 29, 2026. |
+| Time | 8:00 AM - 5:00PM. |
 | Role | Attendee. |
+
+### Published Program
+
+According to the schedule published on the AWS Cloud and AI Day Hanoi page, the main sessions took place across the following time slots:
+
+| Time | Activity |
+| :--- | :--- |
+| 07:30 - 09:00 | Guest reception, check-in, and Expo area opening. |
+| 09:00 - 10:15 | Main Keynote session. |
+| 10:15 - 11:00 | Break, networking, and Expo tour. |
+| 11:00 - 12:05 | Morning breakout sessions. |
+| 12:05 - 13:10 | Lunch, networking, and Expo tour. |
+| 13:10 - 14:50 | Afternoon breakout sessions, part 1. |
+| 14:50 - 15:20 | Mid-afternoon break and Expo tour. |
+| 15:20 - 17:00 | Afternoon breakout sessions, part 2. |
+| 17:00 | Event closing. |
+
 
 ### Featured Speakers
 

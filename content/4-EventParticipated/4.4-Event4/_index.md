@@ -9,6 +9,13 @@ pre: " <b> 4.4. </b> "
 
 I participated in the hands-on STEM activity **Smart Plushies for Children**, which focused on transforming plush toys into interactive companions by combining software programming with trained audio modules. Rather than stopping at a technical prototype, the session guided participants through completing functional smart toys intended as gifts for children.
 
+### Event Information
+
+- **Date:** Monday, October 26, 2026
+- **Time:** 1:30 PM - 3:30 PM
+- **Location:** EC2, L36
+- **Role:** Attendee
+
 ### Activity Objectives
 
 1. **Practical STEM Integration:** Combine programming logic with sound training to build responsive, interactive behaviors inside physical plush toys.

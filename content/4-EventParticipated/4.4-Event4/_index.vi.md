@@ -9,6 +9,12 @@ pre: " <b> 4.4. </b> "
 
 Tôi đã tham gia hoạt động thực hành STEM **Smart Plushies for Children**, tập trung vào việc biến những chú thú nhồi bông thông thường thành những món đồ chơi tương tác thông minh thông qua sự kết hợp giữa lập trình và huấn luyện âm thanh. Không chỉ dừng lại ở mức thử nghiệm kỹ thuật, hoạt động còn hướng tới việc hoàn thiện những sản phẩm trọn vẹn để làm quà tặng cho trẻ em.
 
+### Thông tin sự kiện
+
+- **Ngày tổ chức:** Thứ hai, Ngày 26 tháng 10, 2026
+- **Thời gian:** 1:30 PM - 3:30 PM
+- **Địa điểm:** EC2, L36
+- **Vai trò:** Attendee
 ### Mục tiêu tham gia
 
 1. **Ứng dụng STEM thực hành:** Kết hợp tư duy lập trình với thành phần huấn luyện âm thanh để tạo ra các phản hồi tương tác sinh động trên thú nhồi bông.

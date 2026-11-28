@@ -14,7 +14,25 @@ Tôi đã tham dự sự kiện **AWS Cloud Day and AI** để tìm hiểu cách
 | Hạng mục | Chi tiết |
 | :--- | :--- |
 | Địa điểm | Floor 26, Bitexco Financial Tower, Ho Chi Minh City. |
+| Ngày diễn ra sự kiện | Thứ ba, ngày 29 tháng 9, 2026. |
+| Thời gian | 8:00 AM - 5:00 PM. |
 | Vai trò | Attendee. |
+
+### Chương trình công bố
+
+Theo lịch trình công bố trên trang AWS Cloud and AI Day Hanoi, các khung giờ chính diễn ra như sau:
+
+| Khung giờ | Hoạt động chính |
+| :--- | :--- |
+| 07:30 - 09:00 | Đón khách, làm thủ tục check-in và mở cửa khu vực triển lãm Expo. |
+| 09:00 - 10:15 | Phiên khai mạc chính Keynote. |
+| 10:15 - 11:00 | Giải lao, kết nối giao lưu Networking và tham quan triển lãm. |
+| 11:00 - 12:05 | Các phiên thảo luận chuyên đề buổi sáng. |
+| 12:05 - 13:10 | Ăn trưa, giao lưu và tham quan triển lãm. |
+| 13:10 - 14:50 | Các phiên thảo luận chuyên đề buổi chiều đợt 1. |
+| 14:50 - 15:20 | Giải lao giữa giờ và tham quan triển lãm. |
+| 15:20 - 17:00 | Các phiên thảo luận chuyên đề buổi chiều đợt 2. |
+| 17:00 | Bế mạc sự kiện. |
 
 ### Diễn giả nổi bật
 
