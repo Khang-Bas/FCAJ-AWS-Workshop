@@ -73,4 +73,4 @@ Tôi đã tham dự sự kiện cộng đồng **MEET UP** để tìm hiểu cá
 
 Checked in at the event below:
 
-[MEET UP](4.3-event3/)
+[MEET UP](/images/4-EventParticipated/4.3-Event3/check-in.png)

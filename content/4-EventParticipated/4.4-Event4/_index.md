@@ -41,4 +41,4 @@ What made **Smart Plushies for Children** particularly memorable was how it conn
 
 Checked in at the event below:
 
-[Smart Plushies for Children](4.4-event4/)
+[Smart Plushies for Children](/images/4-EventParticipated/4.4-Event4/check-in.png)

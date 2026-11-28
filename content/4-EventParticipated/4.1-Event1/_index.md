@@ -78,4 +78,4 @@ Rather than viewing a bot purely as a question-answering interface, the speakers
 
 Checked in at the event below:
 
-![Check-in sự kiện](/images/4-EventParticipated/4.1-Event1/check-in.png)
+![CMC Global × VietAWS](/images/4-EventParticipated/4.1-Event1/check-in.png)

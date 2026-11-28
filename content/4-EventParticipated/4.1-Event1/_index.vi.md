@@ -78,4 +78,4 @@ Thay vì chỉ nhìn nhận bot như một giao diện hỏi đáp thông thư�
 
 Checked in at the event below:
 
-![Check-in sự kiện](/images/4-EventParticipated/4.1-Event1/check-in.png)
+![CMC Global × VietAWS](/images/4-EventParticipated/4.1-Event1/check-in.png)

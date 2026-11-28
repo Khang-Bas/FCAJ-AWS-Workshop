@@ -73,4 +73,4 @@ I attended the **MEET UP** community event to explore practical approaches to bu
 
 Checked in at the event below:
 
-[MEET UP](4.3-event3/)
+[MEET UP](/images/4-EventParticipated/4.3-Event3/check-in.png)
