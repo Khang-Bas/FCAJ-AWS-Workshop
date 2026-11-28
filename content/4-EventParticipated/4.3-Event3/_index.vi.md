@@ -70,3 +70,7 @@ Tôi đã tham dự sự kiện cộng đồng **MEET UP** để tìm hiểu cá
 
 - **Bài học thực tiễn:** Một hệ thống agent hiệu quả đòi hỏi quản lý chặt chẽ ngữ cảnh và bộ nhớ để giữ lại thông tin hữu ích đồng thời tối ưu lượng token, đi kèm nguyên tắc phân quyền tối thiểu, kiểm tra kết quả đầu ra và kiểm thử lại sau mỗi lần vá lỗi.
 - **Cảm nhận cá nhân:** Phần demo phỏng vấn bằng AI tiếng Việt gây ấn tượng mạnh với tôi nhờ khả năng đối thoại tự nhiên, còn phần hỏi đáp về Kiro Crew là nội dung tôi tâm đắc nhất vì đi thẳng vào các bài toán thực tế về token, bộ nhớ và phân quyền cho agent.
+
+Checked in at the event below:
+
+[MEET UP](4.3-event3/)

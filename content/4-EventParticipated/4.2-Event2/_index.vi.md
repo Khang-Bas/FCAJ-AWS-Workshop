@@ -128,3 +128,7 @@ Hình mẫu Renaissance Developer kết hợp giữa tính tò mò, tư duy hệ
 - **Giữ quyền làm chủ ở đội ngũ kỹ sư:** Duy trì trách nhiệm rà soát yêu cầu, kiểm tra mã nguồn, bằng chứng kiểm thử và kế hoạch khôi phục ngay cả khi AI đảm nhận phần lớn khâu triển khai.
 - **Xây dựng sự sẵn sàng vận hành như một hệ thống thống nhất:** Kết hợp chặt chẽ quản trị dữ liệu, định danh bảo mật, khả năng chịu lỗi, giám sát và kiểm soát chi phí.
 - **Đo lường bằng hiệu quả nghiệp vụ thực tế:** Đánh giá dựa trên tỷ lệ hoàn thành tác vụ, khả năng khôi phục tin cậy, chất lượng bàn giao và chi phí trên mỗi kết quả hữu ích thay vì chỉ nhìn vào tốc độ sinh mã.
+
+Checked in at the event below:
+
+[AWS Cloud Day and AI](4.2-event2/)

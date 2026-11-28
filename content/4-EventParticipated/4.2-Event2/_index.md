@@ -129,3 +129,7 @@ Modern software engineering demands a Renaissance Developer mindset rooted in cu
 - **Preserve Engineering Ownership:** Maintain human accountability over requirements, code reviews, test evidence, and rollback strategies even when AI accelerates implementation.
 - **Engineer Production Readiness Holistically:** Treat data governance, workload identity, fault tolerance, observability, and cost controls as an integrated operating system.
 - **Evaluate Real Business Value:** Measure success through task completion, dependable recovery, delivery quality, and cost per useful outcome rather than raw code generation speed.
+
+Checked in at the event below:
+
+[AWS Cloud Day and AI](4.2-event2/)

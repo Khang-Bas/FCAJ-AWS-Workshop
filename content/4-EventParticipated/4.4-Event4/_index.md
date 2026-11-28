@@ -38,3 +38,7 @@ I participated in the hands-on STEM activity **Smart Plushies for Children**, wh
 ### Personal Impressions
 
 What made **Smart Plushies for Children** particularly memorable was how it connected hands-on STEM practice with a meaningful community purpose. Applying programming and sound training to craft tangible gifts for children made the technical work feel immediately rewarding and practical.
+
+Checked in at the event below:
+
+[Smart Plushies for Children](4.4-event4/)

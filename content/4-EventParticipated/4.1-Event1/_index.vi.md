@@ -75,3 +75,7 @@ Thay vì chỉ nhìn nhận bot như một giao diện hỏi đáp thông thư�
 5. [AWS: Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html)
 6. [AWS: Agent action confirmation](https://docs.aws.amazon.com/bedrock/latest/userguide/agents-userconfirmation.html)
 7. [AWS: AgentCore Observability](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/observability.html)
+
+Checked in at the event below:
+
+![Check-in sự kiện](/images/4-EventParticipated/4.1-Event1/check-in.png)

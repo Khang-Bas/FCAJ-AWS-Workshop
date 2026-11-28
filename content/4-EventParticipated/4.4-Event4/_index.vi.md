@@ -37,3 +37,7 @@ Tôi đã tham gia hoạt động thực hành STEM **Smart Plushies for Childre
 ### Cảm nhận cá nhân
 
 Điểm khiến tôi ấn tượng nhất ở hoạt động **Smart Plushies for Children** là sự kết hợp hài hòa giữa trải nghiệm thực hành STEM với giá trị chia sẻ dành cho cộng đồng. Việc trực tiếp vận dụng kiến thức lập trình và huấn luyện âm thanh để tạo ra những món quà hoàn chỉnh gửi tặng trẻ em mang lại cảm giác thiết thực và nhiều ý nghĩa.
+
+Checked in at the event below:
+
+[Smart Plushies for Children](4.4-event4/)

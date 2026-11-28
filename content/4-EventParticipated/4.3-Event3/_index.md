@@ -70,3 +70,7 @@ I attended the **MEET UP** community event to explore practical approaches to bu
 
 - **Practical Takeaways:** Effective agent systems require deliberate context and memory management to preserve useful state while controlling token spend, combined with least-privilege permissions, output verification, and retesting after security fixes.
 - **Personal Impressions:** The live Vietnamese AI interview demonstration stood out for its natural conversational flow, while the Kiro Crew Q&A session was my favorite segment because it addressed practical engineering concerns around token usage, memory cleanup, and agent permission boundaries directly.
+
+Checked in at the event below:
+
+[MEET UP](4.3-event3/)
