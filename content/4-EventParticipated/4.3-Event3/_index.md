@@ -6,68 +6,67 @@ chapter: false
 pre: " <b> 4.3. </b> "
 ---
 
-# Event Report: MEET UP
+# Event Recap: MEET UP
+
+I attended the **MEET UP** community event to explore practical approaches to building AI agents, sharing network infrastructure across AWS accounts, and automating security reviews. Across five technical sessions and live demonstrations, the speakers walked through real implementation architectures, operational trade-offs, and governance controls on AWS.
 
 ### Event Information
 
-| Item     | Details                                             |
-| -------- | --------------------------------------------------- |
-| Date     | October 24, 2026                                    |
-| Time     | 09:00–12:00 (UTC+7)                                 |
-| Location | Floor 26, Bitexco Financial Tower, Ho Chi Minh City |
-| Role     | Attendee                                            |
-
-### Purpose
-
-Learn about AI agents, resource sharing, and security checks on AWS.
+- **Date:** October 24, 2026
+- **Time:** 09:00–12:00 (UTC+7)
+- **Location:** Floor 26, Bitexco Financial Tower, Ho Chi Minh City
+- **Role:** Attendee
 
 ### Featured Speakers
 
-- **Kiệt Trần** – AI Engineer, Revve AI.
-- **Long Huỳnh** – DevSecOps, Styl Solution.
-- **Thịnh Nguyễn** – Styl Solution.
-- **Xuân An** – Leader, AWS Student Builder Group HCMUTE.
-- **Khoa Kiều** – Tech Lead, ACB.
-- **Nghi Danh** – AWS Community Builder.
+| Speaker | Role & Organization |
+| :--- | :--- |
+| **Kiệt Trần** | AI Engineer, Revve AI. |
+| **Long Huỳnh** | DevSecOps, Styl Solution. |
+| **Thịnh Nguyễn** | Styl Solution. |
+| **Xuân An** | Leader, AWS Student Builder Group HCMUTE. |
+| **Khoa Kiều** | Tech Lead, ACB. |
+| **Nghi Danh** | AWS Community Builder. |
 
-### Sessions
+### Attendance Objectives
 
-#### Session 1: Hear, Think, Speak – Vietnamese Voice AI
+1. **Agent Design and Memory Control:** Examine how voice and coding agents structure conversation pipelines, isolate runtime environments, and manage context or token usage.
+2. **Multi-Account AWS Networking:** Understand how organizations reuse core networking components across multiple AWS accounts without sacrificing centralized control.
+3. **Automated Security Verification:** Explore how AI-assisted security tools review infrastructure code and execute penetration tests in staging environments.
 
-- The demo AI called a Cloud Engineer candidate for a three-minute Vietnamese interview, then produced a transcript, summary, and score.
-- Flow: greeting → experience → two technical questions → candidate questions → goodbye.
-- The STT → LLM → TTS pipeline needs good Vietnamese handling, interruption support, low latency, and content checks before speech output.
+### Session Highlights & Live Demonstrations
 
-#### Session 2: AWS Resource Access Manager
+#### 1. Hear, Think, Speak: Vietnamese Voice AI
 
-- Share subnets, Transit Gateways, and Resolver rules across accounts to reuse infrastructure.
-- The owner manages the resources; RAM permissions, IAM, and SCPs control access.
-- Useful for enterprises with multiple teams/accounts and centralized network management.
+- A live demonstration showcased an AI voice interviewer conducting a three-minute Vietnamese screening call with a Cloud Engineer candidate, automatically generating a full transcript, summary, and evaluation score afterward.
+- The conversation followed a structured sequence moving from initial greeting and experience review to two technical questions, candidate Q&A, and closing remarks.
+- Building a reliable speech-to-text, LLM, and text-to-speech pipeline for production requires accurate Vietnamese language processing, natural interruption handling, low response latency, and safety checks before generating audio output.
 
-#### Session 3: AWS Continuum / Security Agent
+#### 2. Multi-Account Sharing with AWS Resource Access Manager
 
-- Review designs, Terraform/code, and GitHub/GitLab PRs/MRs; comment on affected lines and suggest patches.
-- Pentest SIT/UAT with test credentials, check exploit chains, and return attack graphs and evidence. Retest after fixing issues.
-- Account for login flows, business context, and task-hour usage.
+- AWS Resource Access Manager enables teams to share subnets, Transit Gateways, and Route 53 Resolver rules across multiple AWS accounts so core infrastructure can be reused efficiently.
+- While the resource owner retains management responsibility, access boundaries are governed through RAM permissions, IAM policies, and Service Control Policies.
+- This pattern fits multi-team enterprises operating separate accounts that still require centralized network administration.
 
-#### Session 4: Amazon Bedrock AgentCore
+#### 3. Automated Reviews and Pentesting with AWS Continuum / Security Agent
 
-- Runtime supports session-isolated MicroVMs, runtime versions, and DEV/PROD endpoints.
-- Memory stores interaction history (STM) and extracts long-term information (LTM) in the background for reuse across sessions.
-- Strategies include Summary, User Preferences, Semantic facts, and Episodic records of how tasks were handled.
+- The session demonstrated reviewing system designs, Terraform templates, application code, and pull or merge requests on GitHub and GitLab by commenting directly on affected lines and proposing patches.
+- Beyond static code analysis, the agent can run penetration tests against SIT and UAT environments using test credentials, trace exploit chains, produce attack graphs with supporting evidence, and retest once fixes are applied.
+- Teams adopting these checks must factor in authentication login flows, surrounding business context, and task-hour consumption.
 
-#### Session 5: Kiro Crew
+#### 4. Runtime Isolation and Memory in Amazon Bedrock AgentCore
 
-- Agents support code reviews and system checks around the clock. The demo collected job-market data and created charts as Artifacts in chat.
-- Auto Compact condenses context; Break down context shows token usage by component. Old memories need cleanup to control usage.
-- Limit permissions to prevent unauthorized infrastructure deletion or exposure of secrets/credentials.
+- Bedrock AgentCore Runtime provides session-isolated MicroVMs alongside versioned runtimes and dedicated DEV and PROD endpoints for controlled deployment.
+- Its memory architecture captures short-term interaction history while asynchronously extracting long-term knowledge in the background for reuse across future sessions.
+- Supported memory strategies cover conversation summaries, user preferences, semantic facts, and episodic records detailing how specific tasks were resolved.
 
-### Takeaways
+#### 5. Continuous Operations and Context Management in Kiro Crew
 
-- Manage context and memory to retain useful information and control token usage.
-- Limit agent permissions, check outputs, and retest after fixes.
+- Kiro Crew uses specialized agents to run code reviews and system health checks continuously around the clock, illustrated by a demo that gathered job-market data and rendered charts directly as chat Artifacts.
+- To keep context windows manageable, Auto Compact condenses active context while the context breakdown view tracks token consumption by component, paired with periodic cleanup of outdated memories.
+- Strict permission boundaries remain essential so autonomous agents cannot delete infrastructure or expose sensitive credentials and secrets.
 
-### My Impressions
+### Key Takeaways & Personal Reflection
 
-The Vietnamese AI interview demo stood out to me. My favourite part was the Kiro Crew Q&A because it got straight to tokens, memory, and agent permissions.
-
+- **Practical Takeaways:** Effective agent systems require deliberate context and memory management to preserve useful state while controlling token spend, combined with least-privilege permissions, output verification, and retesting after security fixes.
+- **Personal Impressions:** The live Vietnamese AI interview demonstration stood out for its natural conversational flow, while the Kiro Crew Q&A session was my favorite segment because it addressed practical engineering concerns around token usage, memory cleanup, and agent permission boundaries directly.

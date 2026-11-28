@@ -1,73 +1,72 @@
 ---
-title: "Event 3"
+title: "Sự kiện 3"
 date: 2026-10-24
 weight: 3
 chapter: false
 pre: " <b> 4.3. </b> "
 ---
 
-# Bài thu hoạch: Buổi MEET UP
+# Báo cáo sự kiện: MEET UP
+
+Tôi đã tham dự sự kiện cộng đồng **MEET UP** để tìm hiểu các phương pháp triển khai AI agent trong thực tế, cách chia sẻ tài nguyên mạng giữa nhiều tài khoản AWS và quy trình tự động hóa kiểm tra bảo mật. Xuyên suốt năm phiên chia sẻ kỹ thuật cùng các phần trình diễn trực tiếp, các diễn giả đã phân tích chi tiết kiến trúc triển khai, những đánh đổi khi vận hành và cơ chế kiểm soát quyền hạn trên AWS.
 
 ### Thông tin sự kiện
 
-| Mục          | Thông tin                                         |
-| ------------ | ------------------------------------------------- |
-| Ngày tổ chức | 24/10/2026                                        |
-| Thời gian    | 09:00–12:00 (UTC+7)                               |
-| Địa điểm     | Tầng 26, Bitexco Financial Tower, TP. Hồ Chí Minh |
-| Vai trò      | Người tham dự                                     |
+- **Ngày tổ chức:** October 24, 2026
+- **Thời gian:** 09:00–12:00 (UTC+7)
+- **Địa điểm:** Floor 26, Bitexco Financial Tower, Ho Chi Minh City
+- **Vai trò:** Attendee
 
-### Mục tiêu
+### Diễn giả nổi bật
 
-Tìm hiểu AI agent, chia sẻ tài nguyên và kiểm tra bảo mật trên AWS.
+| Diễn giả | Vai trò và Tổ chức |
+| :--- | :--- |
+| **Kiệt Trần** | AI Engineer, Revve AI. |
+| **Long Huỳnh** | DevSecOps, Styl Solution. |
+| **Thịnh Nguyễn** | Styl Solution. |
+| **Xuân An** | Leader, AWS Student Builder Group HCMUTE. |
+| **Khoa Kiều** | Tech Lead, ACB. |
+| **Nghi Danh** | AWS Community Builder. |
 
-### Diễn giả tiêu biểu
+### Mục tiêu tham dự
 
-- **Kiệt Trần** – AI Engineer, Revve AI.
-- **Long Huỳnh** – DevSecOps, Styl Solution.
-- **Thịnh Nguyễn** – Styl Solution.
-- **Xuân An** – Leader AWS Student Builder Group HCMUTE.
-- **Khoa Kiều** – Tech Lead ACB.
-- **Nghi Danh** – AWS Community Builder.
+1. **Thiết kế Agent và Quản lý bộ nhớ:** Tìm hiểu cách các agent giọng nói và lập trình tổ chức luồng xử lý hội thoại, cô lập môi trường thực thi cũng như kiểm soát ngữ cảnh và lượng token tiêu thụ.
+2. **Chia sẻ tài nguyên mạng đa tài khoản:** Nắm bắt cơ chế tái sử dụng hạ tầng mạng cốt lõi giữa nhiều tài khoản AWS mà vẫn duy trì quyền quản trị tập trung.
+3. **Tự động hóa kiểm tra bảo mật:** Khảo sát cách các công cụ bảo mật ứng dụng AI rà soát mã nguồn hạ tầng và thực hiện kiểm thử xâm nhập trên môi trường thử nghiệm.
 
-### Nội dung chính
+### Nội dung các phiên chia sẻ và Demo thực tế
 
-#### Session 1: Hear, Think, Speak – Voice AI tiếng Việt
+#### 1. Hear, Think, Speak: Trợ lý giọng nói AI tiếng Việt
 
-- Demo AI gọi phỏng vấn Cloud Engineer bằng tiếng Việt khoảng 3 phút, sau đó có transcript, tóm tắt và điểm đánh giá.
-- Quy trình: chào hỏi → kinh nghiệm → hai câu hỏi kỹ thuật → câu hỏi của ứng viên → kết thúc.
-- Luồng xử lý STT → LLM → TTS cần xử lý tốt tiếng Việt, ngắt lời, độ trễ và kiểm tra nội dung trước khi phát giọng nói.
+- Phần demo trực tiếp trình diễn một AI phỏng vấn gọi điện trao đổi bằng tiếng Việt trong ba phút với ứng viên vị trí Cloud Engineer, sau đó tự động xuất ra bản ghi hội thoại, tóm tắt nội dung và chấm điểm đánh giá.
+- Kịch bản cuộc gọi đi theo trình tự rõ ràng từ chào hỏi, khai thác kinh nghiệm làm việc, đặt hai câu hỏi kỹ thuật, dành thời gian cho ứng viên đặt câu hỏi đến lời chào kết thúc.
+- Để vận hành mượt mà chuỗi chuyển đổi giọng nói sang văn bản, xử lý LLM và tổng hợp giọng nói, hệ thống cần xử lý tốt tiếng Việt, hỗ trợ ngắt lời tự nhiên, giữ độ trễ thấp và kiểm duyệt nội dung trước khi phát âm thanh.
 
-#### Session 2: AWS Resource Access Manager
+#### 2. Chia sẻ tài nguyên đa tài khoản với AWS Resource Access Manager
 
-- Chia sẻ subnet, Transit Gateway và Resolver rules giữa các account để dùng chung hạ tầng.
-- Owner quản lý tài nguyên; RAM permissions, IAM và SCP kiểm soát quyền sử dụng.
-- Hữu ích với doanh nghiệp có nhiều team/account và cần quản lý mạng tập trung.
+- Dịch vụ AWS Resource Access Manager cho phép chia sẻ subnet, Transit Gateway và các quy tắc Route 53 Resolver giữa nhiều tài khoản AWS nhằm tái sử dụng hạ tầng sẵn có.
+- Tài khoản sở hữu vẫn giữ quyền quản lý trực tiếp tài nguyên, trong khi quyền truy cập được kiểm soát chặt chẽ thông qua quyền hạn RAM, chính sách IAM và Service Control Policy.
+- Mô hình này phù hợp với các doanh nghiệp có nhiều nhóm phát triển vận hành trên các tài khoản tách biệt nhưng cần quản lý mạng tập trung.
 
-#### Session 3: AWS Continuum / Security Agent
+#### 3. Rà soát mã nguồn và Kiểm thử bảo mật với AWS Continuum / Security Agent
 
-- Review thiết kế, Terraform/code và PR/MR trên GitHub/GitLab; comment tại dòng lỗi và đề xuất bản vá.
-- Pentest SIT/UAT bằng tài khoản thử, kiểm tra chuỗi lỗ hổng và trả về attack graph, bằng chứng. Sửa xong cần kiểm thử lại.
-- Cần chú ý luồng đăng nhập, ngữ cảnh nghiệp vụ và task-hours khi chạy kiểm tra.
+- Phiên chia sẻ minh họa khả năng rà soát thiết kế hệ thống, mã Terraform, mã nguồn ứng dụng cùng các pull request hoặc merge request trên GitHub và GitLab bằng cách bình luận trực tiếp vào dòng mã bị ảnh hưởng và đề xuất bản vá.
+- Bên cạnh phân tích tĩnh, agent còn có thể kiểm thử xâm nhập trên môi trường SIT và UAT bằng tài khoản thử nghiệm, dò tìm chuỗi lỗ hổng khai thác, xuất sơ đồ tấn công kèm bằng chứng và kiểm thử lại sau khi đội ngũ khắc phục lỗi.
+- Khi áp dụng quy trình này, kỹ sư cần tính đến luồng đăng nhập xác thực, ngữ cảnh nghiệp vụ của hệ thống và mức tiêu thụ giờ tác vụ.
 
-#### Session 4: Amazon Bedrock AgentCore
+#### 4. Cô lập phiên chạy và Quản lý bộ nhớ trong Amazon Bedrock AgentCore
 
-- Runtime hỗ trợ chạy agent trong MicroVM cách ly theo session; quản lý version và endpoint DEV/PROD.
-- Memory lưu lịch sử tương tác (STM) và trích xuất thông tin dài hạn (LTM) ở nền để dùng qua nhiều phiên.
-- Các strategy gồm Summary (tóm tắt), User Preferences (sở thích), Semantic (kiến thức) và Episodic (cách xử lý nhiệm vụ).
+- Môi trường thực thi Bedrock AgentCore Runtime hỗ trợ cô lập từng phiên làm việc bằng MicroVM, quản lý phiên bản runtime và tách biệt các endpoint DEV với PROD.
+- Hệ thống bộ nhớ lưu giữ lịch sử tương tác ngắn hạn đồng thời trích xuất thông tin dài hạn chạy ngầm để tái sử dụng cho các phiên làm việc tiếp theo.
+- Các chiến lược lưu trữ bộ nhớ bao gồm bản tóm tắt hội thoại, sở thích người dùng, dữ kiện ngữ nghĩa và nhật ký tình huống ghi lại cách thức hoàn thành từng tác vụ.
 
-#### Session 5: Kiro Crew
+#### 5. Vận hành liên tục và Kiểm soát ngữ cảnh với Kiro Crew
 
-- Agent hỗ trợ review code, kiểm tra hệ thống 24/7. Demo thu thập dữ liệu việc làm và tạo biểu đồ dạng Artifacts ngay trong chat.
-- Auto Compact rút gọn context; Break down context giúp xem lượng token từng phần. Memory cũ cần được dọn để kiểm soát mức dùng.
-- Giới hạn quyền để agent không tự ý xóa hạ tầng hoặc làm lộ secret/credential.
+- Kiro Crew sử dụng các agent hỗ trợ rà soát mã nguồn và kiểm tra hệ thống liên tục suốt ngày đêm, được minh họa qua bài demo thu thập dữ liệu thị trường việc làm và tạo biểu đồ trực quan ngay dưới dạng Artifacts trong khung chat.
+- Để kiểm soát dung lượng ngữ cảnh, tính năng Auto Compact giúp nén thông tin hội thoại trong khi công cụ phân tách ngữ cảnh hiển thị mức tiêu thụ token theo từng thành phần, kết hợp với việc dọn dẹp bộ nhớ cũ định kỳ.
+- Việc giới hạn quyền hạn của agent là yêu cầu bắt buộc nhằm ngăn chặn rủi ro xóa nhầm hạ tầng hoặc làm lộ thông tin xác thực và khóa bí mật.
 
-### Bài học rút ra
+### Bài học rút ra và Cảm nhận cá nhân
 
-- Quản lý context và memory để agent giữ đúng thông tin, tránh tốn token.
-- Giới hạn quyền của agent, kiểm tra đầu ra và kiểm thử lại sau khi sửa lỗi.
-
-### Cảm nhận
-
-Mình ấn tượng với demo AI phỏng vấn bằng tiếng Việt. Phần mình thích nhất là Q&A của Kiro Crew vì nói thẳng vào chuyện token, memory và quyền của agent.
-
+- **Bài học thực tiễn:** Một hệ thống agent hiệu quả đòi hỏi quản lý chặt chẽ ngữ cảnh và bộ nhớ để giữ lại thông tin hữu ích đồng thời tối ưu lượng token, đi kèm nguyên tắc phân quyền tối thiểu, kiểm tra kết quả đầu ra và kiểm thử lại sau mỗi lần vá lỗi.
+- **Cảm nhận cá nhân:** Phần demo phỏng vấn bằng AI tiếng Việt gây ấn tượng mạnh với tôi nhờ khả năng đối thoại tự nhiên, còn phần hỏi đáp về Kiro Crew là nội dung tôi tâm đắc nhất vì đi thẳng vào các bài toán thực tế về token, bộ nhớ và phân quyền cho agent.

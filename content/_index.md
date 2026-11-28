@@ -10,7 +10,7 @@ chapter: false
 
 &emsp; **Full Name:** Huynh Ba Khang
 
-&emsp; **Phone Number:** (84)0941107873
+&emsp; **Phone Number:** 0941107873
 
 &emsp; **Email:** bakhanghuynh2305@gmail.com
 

@@ -1,84 +1,77 @@
 ---
-title: "Event 1"
+title: "Sự kiện 1"
 date: 2026-09-26
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-# Bài thu hoạch: The Thinking Behind Building the Bot
+# Báo cáo sự kiện: The Thinking Behind Building the Bot
 
-Talkshow **The Thinking Behind Building the Bot** do **CMC Global phối hợp cùng VietAWS** tổ chức tập trung vào tư duy xây dựng AI Agent: từ bài toán lập trình, ứng dụng doanh nghiệp đến việc quyết định mức độ trao quyền cho bot.
+Tôi đã tham dự buổi talkshow **The Thinking Behind Building the Bot** do **CMC Global** và **VietAWS** đồng tổ chức để tìm hiểu cách các hệ thống AI Agent vượt ra khỏi phạm vi trả lời câu hỏi đơn lẻ nhằm giải quyết những bài toán thực tế trong phát triển phần mềm và vận hành doanh nghiệp. Các phiên chia sẻ tập trung vào cách một bot tự động nắm bắt ngữ cảnh, phối hợp cùng đội ngũ kỹ thuật và hoạt động trong giới hạn tự chủ được kiểm soát chặt chẽ.
 
 ### Thông tin sự kiện
 
-| Mục            | Thông tin                                                                      |
-| -------------- | ------------------------------------------------------------------------------ |
-| Ngày tổ chức   | Thứ Bảy, ngày 26/09/2026                                                       |
-| Thời gian      | 09:00–12:00 (UTC+7)                                                            |
-| Địa điểm       | Tầng 26, Bitexco Financial Tower, 2 Hải Triều, phường Sài Gòn, TP. Hồ Chí Minh |
-| Đơn vị tổ chức | CMC Global × VietAWS                                                           |
-| Vai trò        | Người tham dự                                                                  |
+| Ngày tổ chức | Thời gian | Địa điểm | Đơn vị tổ chức | Vai trò |
+| :--- | :--- | :--- | :--- | :--- |
+| Thứ Bảy, ngày 26/09/2026 | 09:00–12:00 UTC+7 | Tầng 26, Tòa nhà Bitexco Financial Tower, số 2 đường Hải Triều, phường Sài Gòn, Thành phố Hồ Chí Minh | CMC Global × VietAWS | Người tham dự |
 
-### Mục tiêu sự kiện
+### Diễn giả nổi bật
 
-- Hiểu cách AI Agent chuyển từ tạo câu trả lời sang lựa chọn công cụ, thực hiện hành động để đạt mục tiêu xác định.
-- Liên hệ thiết kế agent với phối hợp business–dev trái múi giờ: ngữ cảnh ticket, ghi chú tiến độ, thông báo vấn đề và mức tự chủ được kiểm soát.
-- Tiếp cận AI Agent Challenge, trao đổi về kỹ năng Cloud & AI, dự án thực tế và định hướng nghề nghiệp.
+| Diễn giả | Vai trò và Tổ chức |
+| :--- | :--- |
+| **Bùi Nhật Trường** | Technical Leader, CMC Global. |
+| **Nguyễn Gia Hưng** | Head of Solutions Architect, AWS. |
 
-### Diễn giả tiêu biểu
+### Chương trình công bố
 
-- **Bùi Nhật Trường** – Technical Leader, CMC Global.
-- **Nguyễn Gia Hưng** – Head of Solutions Architect, AWS.
+- **09:00–09:30 | Buildathon Kickoff:** Giới thiệu thử thách, mục tiêu, tiêu chí chấm điểm và tổng quan về AWS Cloud cùng GenAI.
+- **09:30–09:45 | Ice-breaking:** Giao lưu với các thành viên tham dự và chuẩn bị phối hợp nhóm.
+- **09:45–10:30 | Talkshow: Building a Career in Cloud & AI:** Góc nhìn từ thực tế doanh nghiệp, các dự án ứng dụng và cơ hội phát triển nghề nghiệp.
+- **10:30–10:45 | Q&A:** Giải đáp thắc mắc về AWS, GenAI, định hướng nghề nghiệp, chứng chỉ và thử thách của chương trình.
+- **10:45–11:15 | AI Agent Challenge:** Thực hành prompt engineering, RAG, knowledge base và các khái niệm cốt lõi về AI Agent.
+- **11:15–11:20 | Closing Remarks:** Chia sẻ tài nguyên học tập và các hoạt động cộng đồng tiếp theo.
 
-### Điểm nhấn chính
+### Mục tiêu tham dự
 
-#### 1. Chương trình được công bố
+1. **Vòng lặp hành động của Agent:** Tìm hiểu cách AI Agent chuyển dịch từ việc chỉ phản hồi câu hỏi sang lựa chọn công cụ và thực thi từng bước để đạt mục tiêu đề ra.
+2. **Phối hợp liên múi giờ:** Liên hệ thiết kế agent với quy trình làm việc giữa khối kinh doanh và phát triển phần mềm ở các múi giờ khác nhau, bao gồm ngữ cảnh ticket, ghi chú tiến độ, cảnh báo sự cố và phân quyền tự chủ có kiểm soát.
+3. **Trao đổi cộng đồng và nghề nghiệp:** Tham gia thử thách AI Agent Challenge, đồng thời trao đổi kinh nghiệm về dự án thực tế, bộ kỹ năng Cloud và AI cùng lộ trình phát triển sự nghiệp.
 
-| Thời gian (UTC+7) | Hoạt động                                 | Nội dung chính                                                                   |
-| ----------------- | ----------------------------------------- | -------------------------------------------------------------------------------- |
-| 09:00–09:30       | Buildathon Kickoff                        | Giới thiệu thử thách, mục tiêu, tiêu chí đánh giá và tổng quan AWS Cloud, GenAI. |
-| 09:30–09:45       | Ice-breaking                              | Làm quen, kết nối và chuẩn bị phối hợp giữa các thành viên.                      |
-| 09:45–10:30       | Talkshow: Building a Career in Cloud & AI | Góc nhìn ngành, dự án thực tế và cơ hội nghề nghiệp.                             |
-| 10:30–10:45       | Q&A                                       | Trao đổi về AWS, GenAI, nghề nghiệp, chứng chỉ và thử thách.                     |
-| 10:45–11:15       | AI Agent Challenge                        | Prompt engineering, RAG, knowledge base và các khái niệm agent.                  |
-| 11:15–11:20       | Closing Remarks                           | Tổng kết, tài liệu học và hoạt động cộng đồng.                                   |
+### Nội dung nổi bật và Demo thực tế
 
-#### 2. Tư duy phía sau việc xây dựng agent
+#### Xây dựng AI Agent như một thành viên trong đội phát triển
 
-Trọng tâm là cách AI Agent hiểu ngữ cảnh, sử dụng bộ nhớ, lựa chọn bước tiếp theo và hỗ trợ developer như một đồng đội. Từ đó đặt ra câu hỏi về công việc nào nên giao cho agent và hệ thống được phép tự quyết đến đâu.
+Thay vì chỉ nhìn nhận bot như một giao diện hỏi đáp thông thường, các diễn giả định vị AI Agent như một cộng sự có khả năng hiểu ngữ cảnh, tận dụng bộ nhớ và tự quyết định bước xử lý tiếp theo. Cách tiếp cận này đặt ra những bài toán kiến trúc quan trọng về việc nên ủy thác tác vụ nào và giới hạn quyền hạn của hệ thống ở mức độ bao nhiêu. Bên cạnh các thảo luận về ứng dụng doanh nghiệp, bài toán phát triển phần mềm và thử thách tương tác cùng bot, sự kiện còn mở ra cơ hội kết nối doanh nghiệp, trao đổi ý tưởng và tham gia phỏng vấn trực tiếp.
 
-Buổi trao đổi có góc nhìn từ bài toán phát triển phần mềm, ứng dụng doanh nghiệp và thử thách tìm hiểu cách bot hoạt động. Bên cạnh phần chuyên môn thì còn có hoạt động kết nối với doanh nghiệp, trao đổi và phỏng vấn.
+#### Demo phối hợp giữa Business, Development và QA qua các múi giờ
 
-#### 3. Demo phối hợp business–dev trái múi giờ và QA
+- Phần trình diễn trực tiếp mô phỏng quy trình làm việc khi bộ phận kinh doanh và đội ngũ phát triển hoạt động ở hai múi giờ tách biệt, trong đó phía kinh doanh gửi ticket cho AI Agent vào khung giờ lập trình viên đã nghỉ làm.
+- Trong khoảng thời gian ngoài giờ hành chính, agent tự động tiếp nhận yêu cầu, ghi nhận nhật ký tiến độ cùng các vướng mắc phát sinh và gửi thông báo để kỹ sư nắm bắt ngay ngữ cảnh khi bắt đầu ngày làm việc mới, minh họa rõ nét cách cộng tác bất đồng bộ giữa các nhóm.
 
-- Demo đặt ra tình huống team business và team dev làm việc ở các múi giờ khác nhau. Khi dev đang ngoài giờ làm việc, business gửi ticket cho AI Agent tiếp nhận và xử lý.
-- Agent xử lý yêu cầu, ghi chú công việc và các vấn đề phát sinh, đồng thời thông báo để dev xem lại khi bắt đầu ngày làm việc. Tình huống minh họa cách agent hỗ trợ phối hợp bất đồng bộ và giữ ngữ cảnh giữa các team.
+### Bài học rút ra
 
-### Kết luận và bài học quan trọng
+#### 1. Cân bằng mức độ tự chủ với rủi ro vận hành
 
-#### 1. Thiết kế mục tiêu và vòng lặp thực thi
+- Quyết định của mô hình ngôn ngữ không thể thay thế cơ chế phân quyền hợp lệ. Quyền truy cập công cụ cần được giới hạn chặt chẽ kèm bước kiểm tra tham số đầu vào, đồng thời mọi thao tác làm thay đổi dữ liệu quan trọng hoặc hệ thống thực tế đều phải có quy trình phê duyệt và khôi phục rõ ràng, chẳng hạn cấu hình [xác nhận của người dùng cho hành động của agent](https://docs.aws.amazon.com/bedrock/latest/userguide/agents-userconfirmation.html).
+- Để đưa một bản demo ấn tượng vào vận hành ổn định, đội ngũ phát triển cần đánh giá tỷ lệ hoàn thành tác vụ, các tình huống lỗi, độ trễ và chi phí, đồng thời kiểm tra dấu vết thực thi qua [AgentCore Observability](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/observability.html) mỗi khi hành vi hệ thống sai lệch so với kỳ vọng.
 
-- Xác định nhiệm vụ cụ thể, tiêu chí hoàn thành, công cụ được phép và điều kiện dừng. Với agent dùng LLM, mô hình đề xuất bước tiếp theo; mã ứng dụng thực thi công cụ được cho phép rồi đưa kết quả trở lại vòng xử lý. Xem [mô tả cơ chế điều phối agent của AWS](https://docs.aws.amazon.com/bedrock/latest/userguide/agents-how.html).
-- Demo ticket cho thấy ghi chú tiến độ cần phân biệt việc đã hoàn thành, điểm đang vướng và hành động tiếp theo dành cho dev. Với công việc liên quan QA, thông báo hoàn tất cần đi kèm kết quả kiểm tra hoặc ghi rõ phần còn cần xác minh.
+#### 2. Phân tách ngữ cảnh hội thoại, bộ nhớ và RAG
 
-#### 2. Phân biệt ngữ cảnh, bộ nhớ và RAG
+- Lịch sử hội thoại chỉ giúp duy trì ngữ cảnh trong một phiên tương tác hiện tại, trong khi bộ nhớ dài hạn đòi hỏi chiến lược lưu trữ và truy xuất trạng thái có chủ đích. Ngược lại, RAG truy xuất các tài liệu liên quan để làm căn cứ cho câu trả lời thay vì ghi nhớ các yêu cầu trước đó của người dùng, như được trình bày trong tài liệu về [AgentCore Memory](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory.html) và [Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html).
+- Khi bàn giao công việc lại cho lập trình viên ở ca làm việc tiếp theo, hệ thống cần cung cấp đầy đủ yêu cầu gốc của ticket, lịch sử các bước đã thực thi và những câu hỏi còn bỏ ngỏ. Việc lưu giữ trạng thái vận hành của ticket phục vụ mục đích khác với việc tra cứu tài liệu tham khảo, và cả hai luồng đều cần kiểm tra độc lập về độ tin cậy của nguồn dữ liệu cũng như quyền truy cập.
 
-- Lịch sử hội thoại giúp giữ ngữ cảnh trong quá trình tương tác; bộ nhớ cần chiến lược lưu, truy hồi thông tin rõ ràng. RAG tìm tài liệu liên quan làm căn cứ trả lời, có vai trò khác với ghi nhớ yêu cầu trước của người dùng. Tham khảo [AgentCore Memory](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory.html) và [Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html).
-- Khi bàn giao trái múi giờ, dev cần xem được yêu cầu ban đầu, các hành động đã thực hiện và câu hỏi còn mở. Lưu trạng thái ticket phục vụ mục đích khác với truy xuất tài liệu tham khảo; chất lượng nguồn và quyền truy cập vẫn cần được kiểm tra riêng.
+#### 3. Xác định rõ mục tiêu và vòng lặp thực thi
 
-#### 3. Trao quyền phù hợp với rủi ro nghiệp vụ
+- Mỗi luồng xử lý của agent cần xác định cụ thể nhiệm vụ, tiêu chí hoàn thành đo lường được, danh sách công cụ được phép gọi và điều kiện dừng. Theo cơ chế [điều phối agent trên AWS](https://docs.aws.amazon.com/bedrock/latest/userguide/agents-how.html), mô hình LLM đề xuất bước tiếp theo, còn mã nguồn ứng dụng sẽ thực thi công cụ hợp lệ và trả kết quả về cho vòng lặp kế tiếp.
+- Như bài demo bàn giao ticket đã chỉ ra, ghi chú tiến độ cần tách bạch rõ phần việc đã xong, các điểm nghẽn hiện tại và hành động tiếp theo dành cho lập trình viên. Riêng với các tác vụ kiểm thử QA, thông báo hoàn tất phải đi kèm kết quả kiểm tra cụ thể hoặc nêu rõ những hạng mục vẫn cần xác minh thủ công.
 
-- Giới hạn quyền công cụ và kiểm tra tham số. Thao tác thay đổi dữ liệu hoặc hệ thống quan trọng cần cơ chế phê duyệt, khôi phục phù hợp; quyết định của mô hình không thay thế việc phân quyền. AWS mô tả [cơ chế xác nhận trước hành động của agent](https://docs.aws.amazon.com/bedrock/latest/userguide/agents-userconfirmation.html) như một cách triển khai.
-- Đánh giá tỷ lệ hoàn thành nhiệm vụ, trường hợp lỗi, độ trễ, chi phí; xem trace thực thi khi hành vi khác kỳ vọng. Những kiểm tra này giúp chuyển từ demo ấn tượng sang ứng dụng có thể vận hành, cải thiện. Tham khảo [AgentCore Observability](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/observability.html).
+### Tài liệu tham khảo
 
-### Nguồn tham khảo
-
-- [Chương trình và poster sự kiện](https://luma.com/8fe9vvps)
-- [CMC Global Careers: bài recap sự kiện](https://vn.linkedin.com/company/cmc-global-careers)
-- [AWS: AI Agent và các thành phần](https://aws.amazon.com/what-is/ai-agents/)
-- [AWS: AgentCore Memory](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory.html)
-- [AWS: Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html)
-- [AWS: xác nhận trước khi thực hiện hành động](https://docs.aws.amazon.com/bedrock/latest/userguide/agents-userconfirmation.html)
-- [AWS: AgentCore Observability](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/observability.html)
-
+1. [Event program and poster](https://luma.com/8fe9vvps)
+2. [CMC Global Careers: event recap](https://vn.linkedin.com/company/cmc-global-careers)
+3. [AWS: What are AI Agents?](https://aws.amazon.com/what-is/ai-agents/)
+4. [AWS: AgentCore Memory](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory.html)
+5. [AWS: Amazon Bedrock Knowledge Bases](https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html)
+6. [AWS: Agent action confirmation](https://docs.aws.amazon.com/bedrock/latest/userguide/agents-userconfirmation.html)
+7. [AWS: AgentCore Observability](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/observability.html)
