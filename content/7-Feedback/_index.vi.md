@@ -45,10 +45,14 @@ Công ty có hỗ trợ phụ cấp thực tập và tạo điều kiện về t
 
 - Bạn có đề xuất gì để cải thiện trải nghiệm trong kỳ thực tập?
 
-* Không ạ
+* Không ạ, đây là trải nghiệm kỳ thực tập tốt nhất mình từng trải nghiệm
 
 - Bạn có muốn tiếp tục chương trình này trong tương lai?
 
-* Có ạ
+* Chắc chắn rồi ạ, hy vọng trong tương lai mình sẽ trở thành mentor cho các bạn thực tập sinh sau này.
+
+
+
 
 - Góp ý khác (tự do chia sẻ):
+* Cảm ơn ban quản lý và các anh chị mentors đã tạo điều kiện tốt nhất để tụi em có thể hoàn thành tốt kỳ OJT vừa qua. Tuy chỉ vỏn vẹn 3 tháng nhưng cũng đã tạo ra được nhiều kỷ niệm cùng với công ty ạ.

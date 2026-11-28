@@ -48,10 +48,11 @@ The company provides an internship allowance and offers flexible working hours w
 
 - Do you have any suggestions to improve the internship experience?
 
-* No
+* No, this has been the best internship experience I have ever had.
 
 - Would you like to continue this program in the future?
 
-* Yes
+* Absolutely. I hope that in the future, I will be able to serve as a mentor to future interns.
 
 - Any other comments (free sharing):
+* Thank you to the management team and our mentors for providing the best possible conditions so that we could successfully complete the recent OJT program. Although it was only three months, we were able to create many memories with the company.
