@@ -24,6 +24,8 @@ Phần này ghi lại các sự kiện em tham dự trong kỳ thực tập, n�
 ### [Sự kiện 2](4.2-Event2/)
 &emsp;**Tên sự kiện:** AWS Cloud Day and AI
 
+&emsp;**Thời gian:** 8:00 AM - 5:00 PM, Thứ ba ngày 29 tháng 9, 2026
+
 &emsp;**Địa điểm:** Floor 26, Bitexco Financial Tower, TP. Hồ Chí Minh
 
 &emsp;**Vai trò:** Người tham dự
@@ -44,6 +46,9 @@ Phần này ghi lại các sự kiện em tham dự trong kỳ thực tập, n�
 ### [Sự kiện 4](4.4-Event4/)
 &emsp;**Tên sự kiện:** Smart Plushies for Children
 
-&emsp;**Nội dung:** Lập trình, huấn luyện âm thanh và làm gấu bông thông minh tặng trẻ em.
+&emsp;**Thời gian:** 1:30 PM - 3:30 PM, Thứ hai ngày 26 tháng 10, 2026
 
-&emsp;**Vai trò:** Người tham gia
+
+&emsp;**Địa điểm:** Floor 36, Bitexco Financial Tower, TP. Hồ Chí Minh
+
+&emsp;**Vai trò:** Người tham dự
