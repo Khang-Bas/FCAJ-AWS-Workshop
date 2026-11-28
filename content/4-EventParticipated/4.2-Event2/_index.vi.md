@@ -131,4 +131,4 @@ Hình mẫu Renaissance Developer kết hợp giữa tính tò mò, tư duy hệ
 
 Checked in at the event below:
 
-[AWS Cloud Day and AI](/images/4-EventParticipated/4.2-Event2/check-in.png)
+![AWS Cloud Day and AI](/images/4-EventParticipated/4.2-Event2/check-in.png)

@@ -132,4 +132,4 @@ Modern software engineering demands a Renaissance Developer mindset rooted in cu
 
 Checked in at the event below:
 
-[AWS Cloud Day and AI](/images/4-EventParticipated/4.2-Event2/check-in.png)
+![AWS Cloud Day and AI](/images/4-EventParticipated/4.2-Event2/check-in.png)

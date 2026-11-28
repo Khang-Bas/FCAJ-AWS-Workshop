@@ -40,4 +40,4 @@ Tôi đã tham gia hoạt động thực hành STEM **Smart Plushies for Childre
 
 Checked in at the event below:
 
-[Smart Plushies for Children](/images/4-EventParticipated/4.4-Event4/check-in.png)
+![Smart Plushies for Children](/images/4-EventParticipated/4.4-Event4/check-in.png)
