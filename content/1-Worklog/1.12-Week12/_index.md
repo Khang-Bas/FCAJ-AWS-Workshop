@@ -21,7 +21,7 @@ pre: " <b> 1.12. </b> "
 
 - **Workshop completion and submission:**
   - Finalized the entire workshop along with all required supporting documents.
-  - Reviewed the deliverables and completed the final submission on time (November 30, 2026).
+  - Reviewed the deliverables and completed the final submission on time.
 - **Final project and Coursera exam preparation:**
   - Continued polishing remaining details of the final project.
   - Reviewed core materials and study notes ahead of the Coursera exam.
