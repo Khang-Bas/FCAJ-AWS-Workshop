@@ -18,7 +18,7 @@ chapter: false
 
 &emsp; **Ngành:** Trí Tuệ Nhân Tạo
 
-&emsp; **Lớp:** AWS092025
+&emsp; **Lớp:** FoodieGUI
 
 &emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Vietnam
 

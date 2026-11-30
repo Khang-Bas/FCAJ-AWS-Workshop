@@ -1,28 +1,49 @@
 ---
 title: "Workshop"
-date: 2025-09-09
 weight: 5
-chapter: true
+chapter: false
 pre: " <b> 5. </b> "
 ---
 
-# S3 Static Website & CloudFront Hosting System
+# Deploying Bite to Business on AWS
 
-In this workshop, we will build a static website hosting and delivery system using **Amazon S3** and **Amazon CloudFront**.
+This workshop walks through deploying a practice environment for **Bite to Business**, a B2B food e-commerce application. The system uses a React frontend, a Spring Boot backend running on AWS, and external services for its database, images, maps, and payments.
 
-#### System Architecture
-The system consists of the following key components:
-1.  **Amazon S3 Bucket**: Stores website source code (HTML, CSS, JS, Images). Configured with **Static Website Hosting** feature.
-2.  **Amazon CloudFront**: Content Delivery Network (CDN) to accelerate website access for global users and reduce load on S3.
-3.  **Security**: Access management via **Block Public Access** and **Bucket Policies/ACLs**.
+Create AWS resources, configure each service through the AWS Management Console, and capture screenshots along the way.
 
-#### Workshop Contents
-The practical labs are divided into sections for easy following:
+## Architecture overview
 
-1.  **[Overview (5.1)](./5.1-workshop-overview)**: Introduction to the workshop and services used.
-2.  **[Preparation (5.2)](./5.2-prerequiste)**: Create S3 Bucket and upload sample travel website source code.
-3.  **[S3 Hosting Config (5.3)](./5.3-s3-static-web)**: Enable Static Website Hosting on the bucket.
-4.  **[Security Config (5.4 - 5.5)](./5.4-config-block-public)**: Configure `Block Public Access` and `ACL` to make the website public.
-5.  **[Verify Website (5.6)](./5.6-check-website)**: Access the website via S3 Endpoint.
-6.  **[CloudFront Integration (5.7)](./5.7-cloudfront)**: Deploy CloudFront CDN to distribute website content.
-7.  **[Cleanup (5.8)](./5.8-cleanup)**: Delete resources to avoid incurring costs.
+Users access the website through **Amazon CloudFront**. The frontend is stored in an **Amazon S3** bucket, while `/api/*` requests are routed to an **Application Load Balancer** and a backend running on **Amazon ECS Fargate**. The backend connects to **Supabase** for data and authentication, as well as other services that support website operations.
+
+The system uses **Amazon Bedrock** for AI features; **Amazon EventBridge, Amazon SQS, AWS Lambda, and Amazon SES** for event and email flows; and **Amazon CloudWatch** for monitoring. Cloudinary, Vietmap, and SePay provide image, mapping, and payment services.
+
+The **Architecture introduction (5.1)** section explains the components and data flows in detail.
+
+## Objectives
+
+By the end of this workshop, you will be able to:
+
+- Create the network and deploy the frontend and backend on AWS.
+- Connect external services and manage configuration using AWS Secrets Manager.
+- Configure AI, queues, email, security, monitoring, and deployment workflows.
+- Validate application flows and clean up the practice resources.
+
+## Workshop contents
+
+1. **Overview:** Architecture, services, and data flows.
+2. **Prerequisites:** AWS account, region, budget, source code, and tools.
+3. **External services:** Supabase, Cloudinary, Vietmap, SePay, and domain.
+4. **Amazon VPC:** Networking, subnets, routes, security groups, and S3 endpoint.
+5. **IAM and Secrets Manager:** Roles, permissions, and protected configuration.
+6. **Amazon ECR:** Build and store the backend image.
+7. **Application Load Balancer:** Target groups, HTTPS, and access logs.
+8. **Amazon ECS Fargate:** Tasks, service, networking, and auto scaling.
+9. **Amazon S3:** Frontend bucket and website assets.
+10. **CloudFront and DNS:** OAC, HTTPS, API routing, and SPA routing.
+11. **Email and events:** SES, SQS, EventBridge, and Lambda.
+12. **Amazon Bedrock:** Model, Guardrails, and AI integration.
+13. **Monitoring and security:** CloudWatch, RUM, Athena, and AWS WAF.
+14. **CI/CD:** GitHub Actions deployments for backend and frontend.
+15. **Testing and validation:** Verify application flows, simulate payment, and inspect logs and metrics.
+16. **Resource cleanup:** Remove workshop resources after completion.
+

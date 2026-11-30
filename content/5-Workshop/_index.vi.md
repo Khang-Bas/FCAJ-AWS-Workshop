@@ -1,28 +1,48 @@
 ---
-title: "Workshop 5"
-date: 2025-09-09
+title: "Workshop"
 weight: 5
-chapter: true
+chapter: false
 pre: " <b> 5. </b> "
 ---
 
-# S3 Static Website & CloudFront Hosting System
+# Triển khai Bite to Business trên AWS
 
-Trong workshop này, chúng ta sẽ xây dựng một hệ thống lưu trữ và phân phối website tĩnh sử dụng **Amazon S3** và **Amazon CloudFront**.
+Workshop hướng dẫn triển khai môi trường thực hành cho **Bite to Business**, một ứng dụng thương mại điện tử B2B về thực phẩm. Hệ thống gồm frontend React, backend Spring Boot chạy trên AWS và các dịch vụ bên ngoài cho cơ sở dữ liệu, hình ảnh, bản đồ và thanh toán.
 
-#### Kiến trúc hệ thống
-Hệ thống bao gồm các thành phần chính:
-1.  **Amazon S3 Bucket**: Lưu trữ mã nguồn website (HTML, CSS, JS, Images). Được cấu hình tính năng **Static Website Hosting**.
-2.  **Amazon CloudFront**: Mạng phân phối nội dung (CDN) giúp tăng tốc độ truy cập website cho người dùng toàn cầu và giảm tải cho S3.
-3.  **Bảo mật**: Quản lý quyền truy cập thông qua **Block Public Access** và **Bucket Policies/ACLs**.
+Tạo tài nguyên trên AWS, cấu hình từng dịch vụ bằng AWS Management Console và chụp ảnh các bước thực hiện.
 
-#### Nội dung Workshop
-Các bài thực hành được chia thành các phần nhỏ để bạn dễ dàng theo dõi:
+## Kiến trúc tổng quan
 
-1.  **[Giới thiệu (5.1)](./5.1-workshop-overview)**: Tổng quan về workshop và các dịch vụ sử dụng.
-2.  **[Chuẩn bị (5.2)](./5.2-prerequiste)**: Tạo S3 Bucket và tải lên mã nguồn website du lịch mẫu.
-3.  **[Cấu hình S3 Hosting (5.3)](./5.3-s3-static-web)**: Bật tính năng Static Website Hosting trên bucket.
-4.  **[Cấu hình Bảo mật (5.4 - 5.5)](./5.4-config-block-public)**: Cấu hình `Block Public Access` và `ACL` để công khai website.
-5.  **[Kiểm tra Website (5.6)](./5.6-check-website)**: Truy cập website thông qua S3 Endpoint.
-6.  **[Tích hợp CloudFront (5.7)](./5.7-cloudfront)**: Triển khai CDN CloudFront để phân phối nội dung website.
-7.  **[Dọn dẹp (5.8)](./5.8-cleanup)**: Xóa tài nguyên để tránh phát sinh chi phí.
+Người dùng truy cập website qua **Amazon CloudFront**. Frontend được lưu trong bucket **Amazon S3**; các yêu cầu `/api/*` được chuyển đến **Application Load Balancer** và backend chạy trên **Amazon ECS Fargate**. Backend kết nối **Supabase** để quản lý dữ liệu và xác thực.Đồng thời kết nối với các dịch vụ khác để phục vụ các nghiệp vụ của website.
+
+Hệ thống sử dụng **Amazon Bedrock** cho các tính năng AI; **Amazon EventBridge, Amazon SQS, AWS Lambda và Amazon SES** cho các luồng sự kiện và email; **Amazon CloudWatch** để theo dõi hoạt động. Cloudinary, Vietmap và SePay cung cấp chức năng hình ảnh, bản đồ và thanh toán.
+
+Phần **Giới thiệu kiến trúc (5.1)** sẽ trình bày chi tiết các thành phần và luồng dữ liệu.
+
+## Mục tiêu
+
+Sau workshop, bạn có thể:
+
+- Tạo hạ tầng mạng, triển khai frontend và backend trên AWS.
+- Kết nối ứng dụng với các dịch vụ ngoài và quản lý thông tin cấu hình bằng AWS Secrets Manager.
+- Cấu hình AI, hàng đợi, email, bảo mật, giám sát và quy trình triển khai.
+- Kiểm tra các luồng ứng dụng và dọn tài nguyên thực hành sau khi hoàn tất.
+
+## Nội dung workshop
+
+1. **Tổng quan:** Kiến trúc, dịch vụ và luồng dữ liệu.
+2. **Chuẩn bị:** Tài khoản AWS, region, ngân sách, mã nguồn và công cụ.
+3. **Dịch vụ bên ngoài:** Supabase, Cloudinary, Vietmap, SePay và domain.
+4. **Amazon VPC:** Mạng, subnet, route, security group và S3 endpoint.
+5. **IAM và Secrets Manager:** Role, quyền truy cập và cấu hình bảo mật.
+6. **Amazon ECR:** Đóng gói và lưu image backend.
+7. **Application Load Balancer:** Target group, HTTPS và access logs.
+8. **Amazon ECS Fargate:** Task, service, networking và auto scaling.
+9. **Amazon S3:** Bucket frontend và nội dung website.
+10. **CloudFront và DNS:** OAC, HTTPS, định tuyến API và SPA.
+11. **Email và sự kiện:** SES, SQS, EventBridge và Lambda.
+12. **Amazon Bedrock:** Model, Guardrails và tích hợp AI.
+13. **Giám sát và bảo mật:** CloudWatch, RUM, Athena và AWS WAF.
+14. **CI/CD:** GitHub Actions triển khai backend và frontend.
+15. **Kiểm thử và đánh giá:** Kiểm tra luồng ứng dụng, thanh toán thử, logs và metrics.
+16. **Dọn dẹp tài nguyên:** Xóa tài nguyên thực hành sau khi hoàn tất.

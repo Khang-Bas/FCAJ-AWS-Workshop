@@ -18,7 +18,7 @@ chapter: false
 
 &emsp; **Major:** Artificial intelligence (AI)
 
-&emsp; **Class:** AWS092026
+&emsp; **Class:** FoodieGUI
 
 &emsp; **Internship Company:** Amazon Web Services Vietnam Co., Ltd.
 
