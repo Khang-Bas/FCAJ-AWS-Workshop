@@ -52,3 +52,15 @@ This section records events I attended during my internship, the topics discusse
 
 
 &emsp;**Role:** Attendee
+
+---
+
+### [Event 5](4.5-Event5/)
+&emsp;**Event Name:** Meet Up
+
+&emsp;**Date & Time:** 09:00–12:00 (UTC+7), November 14, 2026
+
+&emsp;**Location:** Floor 26, Bitexco Financial Tower, Ho Chi Minh City
+
+
+&emsp;**Role:** Attendee

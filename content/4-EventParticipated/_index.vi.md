@@ -52,3 +52,15 @@ Phần này ghi lại các sự kiện em tham dự trong kỳ thực tập, n�
 &emsp;**Địa điểm:** Floor 36, Bitexco Financial Tower, TP. Hồ Chí Minh
 
 &emsp;**Vai trò:** Người tham dự
+
+---
+
+### [Sự kiện 5](4.5-Event5/)
+&emsp;**Tên sự kiện:** Meet Up
+
+&emsp;**Thời gian:** 09:00–12:00 (UTC+7), ngày 14/11/2026
+
+
+&emsp;**Địa điểm:** Floor 26, Bitexco Financial Tower, TP. Hồ Chí Minh
+
+&emsp;**Vai trò:** Người tham dự
