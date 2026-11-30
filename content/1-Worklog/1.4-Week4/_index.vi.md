@@ -24,5 +24,15 @@ pre: " <b> 1.4. </b> "
 
 ### Kết quả đạt được tuần 4:
 
-- Phân loại được các chế độ cụm ElastiCache, định tuyến VPC Peering với Transit Gateway, cơ chế chuyển đổi dự phòng origin trên CloudFront và sự khác nhau giữa Lambda@Edge với CloudFront Functions.
-- Viết mã Python thao tác với Redis, cấu hình phân phối CloudFront kèm hàm xử lý tại edge và triển khai máy trạm ảo Amazon WorkSpaces.
+- **Caching với ElastiCache (Redis) và mạng Transit Gateway:**
+  - Nắm cơ chế cluster mode của Redis và dùng Python Boto3 thao tác với string, hash, Pub/Sub và stream.
+  - So sánh VPC Peering với mô hình hub-and-spoke của Transit Gateway cùng kết nối hybrid và Network Load Balancer.
+- **Phân phối nội dung, failover và bảo mật trên CloudFront:**
+  - Host web tĩnh trên S3 qua CloudFront với OAC, thử nghiệm xóa cache và cấu hình trang lỗi 403/504 tùy chỉnh.
+  - Tạo Origin Group đa vùng để tự động chuyển đổi khi có lỗi và áp dụng chính sách security headers.
+- **Xử lý tại biên với Lambda@Edge:**
+  - Tạo cache behavior cho đường dẫn `/serverless` và triển khai hàm Lambda@Edge Node.js tại vùng `us-east-1`.
+  - Cập nhật IAM trust policy và kiểm tra các bản sao tại edge location khi xử lý origin request.
+- **Amazon WorkSpaces và lập kế hoạch đồ án nhóm:**
+  - Triển khai, kết nối thử nghiệm máy ảo Windows trên Amazon WorkSpaces rồi dọn dẹp tài nguyên sau bài lab.
+  - Chốt đề tài dự án cùng cả nhóm và phân chia đầu việc cụ thể cho từng vị trí.

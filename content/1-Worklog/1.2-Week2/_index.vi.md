@@ -24,5 +24,15 @@ pre: " <b> 1.2. </b> "
 
 ### Kết quả đạt được tuần 2:
 
-- Phân biệt được RDS Multi-AZ với Read Replicas, lưu trữ EFS với FSx, và sự khác nhau giữa Lightsail và EC2.
-- Hiểu cách kết nối EC2 với RDS, cách dùng snapshot và container trên Lightsail, cũng như cơ chế hoạt động của Auto Scaling cùng Load Balancer.
+- **Cơ sở dữ liệu Amazon RDS và triển khai ứng dụng trên EC2:**
+  - Khởi tạo RDS MySQL chạy Multi-AZ trong VPC riêng, đồng thời nắm rõ cơ chế Read Replicas, sao lưu và bảo mật KMS.
+  - Kết nối EC2 tới RDS, tạo bảng dữ liệu mẫu và chạy ứng dụng Node.js bằng PM2.
+- **Lưu trữ dùng chung, di chuyển hạ tầng và quản trị Lightsail:**
+  - Nắm rõ các giải pháp EFS, FSx cùng AWS MGN, đồng thời tạo database MySQL được quản lý trên Amazon Lightsail.
+  - Siết chặt tường lửa SSH, nâng cấp máy chủ Lightsail qua snapshot và chuyển static IP, tạo cảnh báo CPU rồi dọn dẹp tài nguyên.
+- **Triển khai container với Lightsail Containers:**
+  - Khởi tạo Lightsail container service với cấu hình node phù hợp kèm endpoint HTTPS tích hợp sẵn.
+  - Triển khai image nginx từ Docker Hub qua cổng 80 có health check và kiểm tra trực tiếp trên trình duyệt cùng CloudShell.
+- **Mở rộng và chịu lỗi với Auto Scaling Group:**
+  - Cấu hình Launch Template, Elastic Load Balancer, Target Group và Auto Scaling Group cho ứng dụng web kết nối RDS.
+  - Thử nghiệm cơ chế tự thay thế máy chủ lỗi cùng các chính sách scaling (thủ công, theo lịch, động, dự đoán) rồi dọn sạch môi trường lab.

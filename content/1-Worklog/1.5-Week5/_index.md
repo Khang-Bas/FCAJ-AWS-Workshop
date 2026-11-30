@@ -24,5 +24,15 @@ pre: " <b> 1.5. </b> "
 
 ### Week 5 Achievements:
 
-- Break down heterogeneous database migration with SCT and DMS, rate versus cron Lambda schedules, and tag-based versus stack-based Resource Groups.
-- Apply Python Lambda automation to control EC2 runtime, monitor metrics with Grafana, and write specs before coding in Kiro SDD.
+- **VM and database migration:**
+  - Reviewed VM Import/Export via S3 alongside core compute, shared storage, and MGN options.
+  - Studied heterogeneous schema conversion with AWS SCT and low-downtime replication using AWS DMS and DMS Serverless.
+- **EC2 cost automation and Grafana monitoring:**
+  - Wrote Python Lambda functions with IAM roles, tags, and rate/cron schedules to auto stop/start EC2 instances and notify Slack.
+  - Explored Grafana dynamic dashboards, alert rules, and ad-hoc log queries with Loki across multiple data sources.
+- **Spec-Driven Development with Kiro:**
+  - Learned how Kiro SDD uses technical specs as a shared contract across teams to prevent documentation drift.
+  - Practiced the spec-first workflow by defining scope, rules, and error states before writing code and tests.
+- **Resource management with Tags and Resource Groups:**
+  - Used key-value tags to categorize AWS infrastructure by purpose, owner, and environment.
+  - Grouped and managed regional resources using tag-based and CloudFormation stack-based queries in Resource Groups.

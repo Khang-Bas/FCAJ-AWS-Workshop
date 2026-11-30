@@ -24,5 +24,15 @@ pre: " <b> 1.3. </b> "
 
 ### Kết quả đạt được tuần 3:
 
-- Nắm rõ sự khác nhau giữa metric và log trên CloudWatch, Inbound và Outbound Endpoint của Route 53, cùng Client và Resource trong Boto3.
-- Thành thạo cách quản lý tài nguyên AWS bằng AWS CLI và thao tác dữ liệu DynamoDB qua mã Python.
+- **Giám sát và ghi log với CloudWatch:**
+  - Thu thập metrics và logs từ EC2 qua CloudWatch Agent, truy vấn bằng Logs Insights và tạo dashboard.
+  - Tạo custom metrics từ log lỗi bằng metric filters và cài cảnh báo email qua SNS.
+- **Triển khai Hybrid DNS bằng Route 53 Resolver:**
+  - Cấu hình Inbound và Outbound Endpoints trên các private subnet để phân giải DNS hai chiều.
+  - Tạo Forward Resolver Rules trỏ về máy chủ DNS của AWS Managed Microsoft AD.
+- **Quản lý tài nguyên qua AWS CLI:**
+  - Thiết lập profile CLI để thao tác với S3 bucket và gửi thông báo email qua SNS.
+  - Tạo IAM, hạ tầng mạng VPC và khởi chạy EC2 bằng dòng lệnh rồi dọn dẹp tài nguyên.
+- **DynamoDB và Python SDK (Boto3):**
+  - Tạo bảng DynamoDB cùng Global Secondary Indexes và thực hành CRUD trên Console, CloudShell.
+  - Dùng Boto3 (Client và Resource) trong Python để truy vấn, cập nhật và xóa dữ liệu DynamoDB.

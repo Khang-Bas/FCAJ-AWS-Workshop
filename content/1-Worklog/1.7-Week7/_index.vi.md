@@ -24,5 +24,15 @@ pre: " <b> 1.7. </b> "
 
 ### Kết quả đạt được tuần 7:
 
-- Đánh giá được cơ chế truy cập đa tài khoản qua IAM Identity Center, giới hạn quyền tối đa bằng Permission Boundary và sự khác nhau giữa Gateway với Interface VPC Endpoint.
-- Triển khai được điều kiện IP và thời gian cho IAM role, theo dõi điểm tuân thủ trên Security Hub và lọc truy vấn qua AWS WAF Web ACL.
+- **IAM Identity Center và Permission Boundaries:**
+  - Tìm hiểu quản lý truy cập đa tài khoản qua IAM Identity Center, cấu hình CLI, giới hạn theo thời gian và Identity Store APIs.
+  - Áp dụng IAM Permission Boundaries để giới hạn quyền tối đa cho user và ngăn chặn leo thang đặc quyền.
+- **IAM Role có điều kiện và AWS Security Hub:**
+  - Cấu hình chuyển đổi IAM Role kèm điều kiện giới hạn theo địa chỉ IP và khung thời gian truy cập.
+  - Kích hoạt AWS Security Hub để gom cảnh báo từ GuardDuty, Inspector, Macie và theo dõi điểm tuân thủ bảo mật.
+- **Truy cập S3 riêng tư bằng VPC Endpoints:**
+  - Triển khai Gateway Endpoint trong private VPC và Interface Endpoint cho kết nối S3 hybrid qua VPC peering.
+  - Thử nghiệm phân giải DNS với Route 53 Resolver, áp dụng endpoint policies và dọn dẹp tài nguyên sau bài lab.
+- **Bảo vệ ứng dụng web với AWS WAF:**
+  - Cấu hình Web ACL trên AWS WAF với các bộ rule quản lý sẵn, rule tùy chỉnh và nâng cao cho ứng dụng web mẫu.
+  - Kiểm thử khả năng lọc lưu lượng, bật ghi log request và xóa sạch toàn bộ tài nguyên thử nghiệm.

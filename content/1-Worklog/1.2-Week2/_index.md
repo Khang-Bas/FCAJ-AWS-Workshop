@@ -24,5 +24,15 @@ pre: " <b> 1.2. </b> "
 
 ### Week 2 Achievements:
 
-- Distinguish RDS Multi-AZ and Read Replicas, EFS and FSx storage, and Lightsail versus EC2.
-- Understand how EC2 connects to RDS, how Lightsail snapshots and containers work, and how Auto Scaling works with a Load Balancer.
+- **Managed databases and EC2 app deployment:**
+  - Provisioned a private Multi-AZ MySQL RDS instance and reviewed Read Replicas, backups, and KMS security.
+  - Connected an EC2 instance to RDS, initialized sample data, and ran a Node.js app with PM2.
+- **Shared storage, migration, and Lightsail operations:**
+  - Reviewed EFS, FSx, and AWS MGN, then set up a managed MySQL database in Amazon Lightsail.
+  - Tightened Lightsail SSH firewall rules, upgraded an instance via snapshot and static IP switch, set up CPU alarms, and cleaned up resources.
+- **Container hosting with Lightsail Containers:**
+  - Created a Lightsail container service configured with node power, scale, and a managed HTTPS endpoint.
+  - Deployed an nginx image from Docker Hub on port 80 with a health check and verified it via browser and CloudShell.
+- **Scaling and high availability with Auto Scaling Groups:**
+  - Built a Launch Template, Elastic Load Balancer, Target Group, and Auto Scaling Group for an EC2-RDS web app.
+  - Tested auto-healing along with manual, scheduled, dynamic, and predictive scaling policies before tearing down the lab.

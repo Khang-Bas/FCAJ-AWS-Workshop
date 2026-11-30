@@ -24,5 +24,15 @@ pre: " <b> 1.1. </b> "
 
 ### Kết quả đạt được tuần 1:
 
-- Thiết lập bảo mật tài khoản AWS, cấu hình ngân sách theo dõi chi phí và tổ chức IAM user, group, role theo nguyên tắc đặc quyền tối thiểu.
-- Triển khai và kiểm thử thành công hạ tầng AWS cơ bản gồm mạng VPC, máy chủ EC2 public và private, thao tác CLI trên CloudShell và lưu trữ Amazon S3 kèm dọn dẹp tài nguyên đúng chuẩn.
+- **Thiết lập tài khoản, chi phí và IAM:**
+  - Bảo mật tài khoản root bằng MFA, nắm cơ chế Free Tier và tạo cảnh báo chi tiêu với AWS Budgets.
+  - Quản lý IAM users, groups và cấu hình Switch Role theo nguyên tắc đặc quyền tối thiểu.
+- **Mạng và bảo mật trên Amazon VPC:**
+  - Triển khai VPC gồm public/private subnets, gateways, Security Groups và Network ACLs.
+  - Nắm các mô hình kết nối đa VPC, mạng hybrid (VPN, Direct Connect) và cân bằng tải.
+- **Triển khai EC2 và phân quyền ứng dụng:**
+  - Khởi tạo EC2 Linux/Windows và kết nối vào máy chủ private qua bastion host cùng Instance Connect Endpoint.
+  - Triển khai thử ứng dụng Node.js trên EC2 và cấp quyền bằng IAM Role thay cho khóa truy cập tĩnh.
+- **Thao tác với CloudShell và Amazon S3:**
+  - Dùng AWS CloudShell chạy lệnh AWS CLI để quản lý và dọn dẹp tài nguyên trực tiếp trên trình duyệt.
+  - Host web tĩnh trên S3 kết hợp CloudFront, thực hành versioning, replication và xóa sạch toàn bộ tài nguyên sau bài lab.

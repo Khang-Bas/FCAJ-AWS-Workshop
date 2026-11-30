@@ -24,5 +24,17 @@ pre: " <b> 1.3. </b> "
 
 ### Week 3 Achievements:
 
-- Tell apart CloudWatch metrics and logs, Route 53 Inbound and Outbound Endpoints, and Boto3 Client versus Resource interfaces.
-- Learn how to manage AWS resources through the AWS CLI and run DynamoDB operations in Python.
+### Week 3 Achievements:
+
+- **Monitoring and logging with CloudWatch:**
+  - Collected EC2 metrics and logs via CloudWatch Agent, queried them with Logs Insights, and built dashboards.
+  - Turned log errors into custom metrics using metric filters and set up SNS email alerts.
+- **Hybrid DNS with Route 53 Resolver:**
+  - Set up Inbound and Outbound Endpoints across private subnets for two-way DNS resolution.
+  - Configured Forward Resolver Rules pointing to AWS Managed Microsoft AD DNS servers.
+- **Resource management with AWS CLI:**
+  - Configured CLI profiles to manage S3 buckets and send email notifications via SNS.
+  - Provisioned IAM users, VPC networks, and EC2 instances from the command line before cleaning up.
+- **DynamoDB and Python SDK (Boto3):**
+  - Built DynamoDB tables and Global Secondary Indexes, running CRUD operations via Console and CloudShell.
+  - Used Boto3 Clients and Resources in Python to query, update, and delete DynamoDB items.

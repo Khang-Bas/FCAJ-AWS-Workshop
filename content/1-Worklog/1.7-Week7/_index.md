@@ -24,5 +24,15 @@ pre: " <b> 1.7. </b> "
 
 ### Week 7 Achievements:
 
-- Assess multi-account access via IAM Identity Center, maximum privilege limits with Permission Boundaries, and Gateway versus Interface VPC Endpoints.
-- Enforce IP and time-based role conditions, monitor compliance scores in Security Hub, and filter requests using AWS WAF Web ACLs.
+- **Identity Center and Permission Boundaries:**
+  - Reviewed multi-account access with IAM Identity Center, including CLI setup, time-based controls, and Identity Store APIs.
+  - Applied IAM Permission Boundaries to cap effective user permissions and prevent privilege escalation.
+- **Conditional IAM roles and Security Hub:**
+  - Set up IAM role switching restricted by IP address and time window conditions.
+  - Enabled AWS Security Hub to aggregate alerts from GuardDuty, Inspector, and Macie and check compliance scores.
+- **Private S3 connectivity with VPC Endpoints:**
+  - Set up a Gateway Endpoint for private VPC access and an Interface Endpoint for hybrid S3 access over VPC peering.
+  - Tested Route 53 Resolver DNS routing and applied VPC endpoint policies before tearing down the lab.
+- **Traffic filtering with AWS WAF:**
+  - Protected a sample web app using AWS WAF Web ACLs with managed, custom, and advanced rules.
+  - Verified rule actions against incoming requests, turned on logging, and cleaned up all resources.

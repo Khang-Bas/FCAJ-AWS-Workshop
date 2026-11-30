@@ -24,5 +24,15 @@ pre: " <b> 1.5. </b> "
 
 ### Kết quả đạt được tuần 5:
 
-- Phân tích được quy trình chuyển đổi cơ sở dữ liệu với SCT và DMS, lịch chạy Lambda rate-based với cron-based, cùng hai kiểu truy vấn Resource Groups.
-- Vận dụng được hàm Python Lambda để bật tắt EC2 tự động, theo dõi metric trên Grafana và viết đặc tả trước khi lập trình theo Kiro SDD.
+- **Di chuyển máy ảo và cơ sở dữ liệu:**
+  - Nắm cơ chế VM Import/Export qua S3 cùng các tùy chọn compute, lưu trữ dùng chung và AWS MGN.
+  - Tìm hiểu chuyển đổi schema không đồng nhất bằng AWS SCT và di chuyển dữ liệu ít gián đoạn với AWS DMS, DMS Serverless.
+- **Tự động hóa chi phí EC2 và giám sát với Grafana:**
+  - Viết hàm Python Lambda kết hợp IAM role, tag và lịch rate/cron để tự động bật/tắt EC2 kèm thông báo Slack.
+  - Tìm hiểu cách tạo dashboard động, thiết lập cảnh báo và truy vấn log với Loki từ nhiều nguồn dữ liệu trên Grafana.
+- **Phát triển hướng đặc tả với Kiro (SDD):**
+  - Nắm cách Kiro SDD dùng tài liệu đặc tả làm chuẩn chung giữa các nhóm để tránh lệch pha giữa tài liệu và code.
+  - Áp dụng quy trình spec-first: chốt phạm vi, quy tắc và trạng thái lỗi trước khi viết code và kiểm thử.
+- **Quản lý tài nguyên bằng Tags và Resource Groups:**
+  - Dùng cặp key-value tags để phân loại hạ tầng AWS theo mục đích, người phụ trách và môi trường.
+  - Gom nhóm và quản lý tài nguyên trong cùng region qua truy vấn theo tag và theo CloudFormation stack trên Resource Groups.

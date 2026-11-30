@@ -24,5 +24,15 @@ pre: " <b> 1.1. </b> "
 
 ### Week 1 Achievements:
 
-- Set up AWS account security, cost budgets, and IAM users, groups, and roles following least privilege practices.
-- Deployed and tested core AWS infrastructure covering VPC networking, public and private EC2 instances, CloudShell CLI operations, and Amazon S3 storage with proper resource cleanup.
+- **Account setup, cost management, and IAM:**
+  - Secured the root account with MFA, reviewed Free Tier limits, and set up AWS Budgets alerts.
+  - Managed IAM users, groups, and Switch Role access under the least privilege principle.
+- **VPC networking and security:**
+  - Deployed a VPC with public and private subnets, gateways, Security Groups, and Network ACLs.
+  - Reviewed multi-VPC connectivity, hybrid networking (VPN, Direct Connect), and load balancing.
+- **EC2 deployment and permissions:**
+  - Launched Linux and Windows EC2 instances and accessed private servers via a bastion host and Instance Connect Endpoint.
+  - Deployed a sample Node.js app using an attached IAM Role instead of static access keys.
+- **CloudShell and Amazon S3:**
+  - Used AWS CloudShell to run AWS CLI commands for managing and cleaning up resources.
+  - Hosted a static site on S3 with CloudFront, tested versioning and replication, and cleaned up all resources afterward.

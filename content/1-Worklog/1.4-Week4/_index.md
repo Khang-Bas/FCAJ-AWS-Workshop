@@ -24,5 +24,15 @@ pre: " <b> 1.4. </b> "
 
 ### Week 4 Achievements:
 
-- Differentiate ElastiCache cluster modes, VPC Peering versus Transit Gateway routing, CloudFront origin failover, and Lambda@Edge versus CloudFront Functions.
-- Build Python scripts for Redis operations, configure CloudFront distributions with edge functions, and deploy Amazon WorkSpaces.
+- **ElastiCache (Redis) and Transit Gateway networking:**
+  - Reviewed Redis cluster modes and used Python Boto3 to run string, hash, Pub/Sub, and stream operations.
+  - Compared VPC Peering with Transit Gateway hub-and-spoke routing, hybrid connections, and Network Load Balancers.
+- **CloudFront delivery, failover, and security:**
+  - Hosted static web content on S3 behind CloudFront with OAC, tested cache invalidations, and set up custom 403/504 error pages.
+  - Built a multi-region Origin Group for automatic failover and applied managed security headers.
+- **Edge computing with Lambda@Edge:**
+  - Created a `/serverless` cache behavior and deployed a Node.js Lambda@Edge function from `us-east-1`.
+  - Updated the IAM trust policy and verified edge replicas processing origin request headers.
+- **Amazon WorkSpaces and team project planning:**
+  - Deployed and connected to a Windows virtual desktop on Amazon WorkSpaces before cleaning up lab resources.
+  - Finalized the team project topic and mapped out task responsibilities for each role.
