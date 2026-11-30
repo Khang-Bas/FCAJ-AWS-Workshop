@@ -16,7 +16,7 @@ chapter: false
 
 &emsp; **University:** FPT University Campus HCM
 
-&emsp; **Major:** Artificial intelligence (AI)
+&emsp; **Major:** Artificial Intelligence (AI)
 
 &emsp; **Class:** FoodieGUI
 

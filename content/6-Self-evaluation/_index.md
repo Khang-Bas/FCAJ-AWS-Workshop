@@ -6,6 +6,7 @@ pre: " <b> 6. </b> "
 ---
 
 During my internship at **Amazon Web Services Vietnam Co., Ltd.** from **14/09/2026** to **14/12/2026**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.  
+
 I participated in building **Bite to Business**, a website providing food supply solutions for businesses and households, through which I improved my skills in cloud architecture design, backend API development, deployment, reporting, and teamwork.  
 
 
@@ -13,7 +14,7 @@ To objectively reflect on my internship period, I would like to evaluate myself 
 
 | No. | Criteria                            | Description                                                                                      | Good | Fair | Average |
 | --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | ---- | ---- | ------- |
-| 1   | **Professional knowledge & skills** | Understanding of the field, applying knowledge in practice, proficiency with tools, work quality | ✅    | ☐    | ☐       |
+| 1   | **Professional knowledge & skills** | Understanding of the field, applying knowledge in practice, proficiency with tools, work quality | ☐    | ✅    | ☐       |
 | 2   | **Ability to learn**                | Ability to absorb new knowledge and learn quickly                                                | ☐    | ✅    | ☐       |
 | 3   | **Proactiveness**                   | Taking initiative, seeking out tasks without waiting for instructions                            | ☐    | ☐    | ✅       |
 | 4   | **Sense of responsibility**         | Completing tasks on time and ensuring quality                                                    | ✅    | ☐    | ☐       |
